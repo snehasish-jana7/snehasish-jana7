@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi 👋, I'm Snehasish Jana
 
 <!--
 **snehasish-jana7/snehasish-jana7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
